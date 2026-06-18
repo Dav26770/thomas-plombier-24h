@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <title>Nous contacter | Thomas Plombier 24h/24h</title>
+  <meta name="description" content="Contactez Thomas Plombier 24h/24h à Paris 13e : appelez le 01 00 00 00 00, remplissez notre formulaire de devis ou trouvez-nous au 2 rue du Chevaleret, 75013 Paris. Disponible 24h/24, 7j/7.">
+  <link rel="canonical" href="https://[DOMAINE]/contact.html">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2A4035">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="icon" href="favicon.svg">
+  <script src="assets/js/main.js" defer></script>
+  <style>
+    /* Styles scoped page-contact uniquement */
+    body.page-contact .contact-split {
+      display: grid;
+      grid-template-columns: 1fr 1.4fr;
+      gap: var(--sp-7);
+      align-items: start;
+    }
+    @media (max-width: 860px) {
+      body.page-contact .contact-split {
+        grid-template-columns: 1fr;
+      }
+    }
+    body.page-contact .horaires-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--sp-2) var(--sp-5);
+      margin-top: var(--sp-4);
+    }
+    body.page-contact .horaire-item {
+      display: flex;
+      justify-content: space-between;
+      padding: var(--sp-2) 0;
+      border-bottom: 1px solid var(--line);
+      font-size: var(--fs-sm);
+    }
+    body.page-contact .horaire-item .jour {
+      color: var(--ink-soft);
+      font-weight: 500;
+    }
+    body.page-contact .horaire-item .heure {
+      color: var(--c-primary);
+      font-weight: 700;
+    }
+    body.page-contact .map-placeholder {
+      background: var(--c-light-200);
+      border: 2px dashed var(--c-cream-line);
+      border-radius: var(--r-md);
+      padding: var(--sp-6);
+      text-align: center;
+      color: var(--ink-soft);
+      font-size: var(--fs-sm);
+      margin-top: var(--sp-4);
+    }
+    body.page-contact .urgence-block {
+      background: var(--c-dark);
+      border-radius: var(--r-lg);
+      padding: var(--sp-6);
+      color: var(--c-light);
+      text-align: center;
+    }
+    body.page-contact .urgence-block h3 {
+      color: var(--c-light);
+      margin-bottom: var(--sp-2);
+      font-family: var(--font-title);
+      font-size: var(--fs-h3);
+    }
+    body.page-contact .urgence-block p {
+      color: var(--c-dark-200);
+      margin-bottom: var(--sp-4);
+      font-size: var(--fs-lead);
+    }
+    body.page-contact .urgence-block .big-tel {
+      display: block;
+      font-size: clamp(1.8rem, 1.3rem + 2vw, 2.6rem);
+      font-family: var(--font-title);
+      color: var(--c-primary-300);
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-decoration: none;
+      margin-bottom: var(--sp-4);
+      transition: color var(--t-fast);
+    }
+    body.page-contact .urgence-block .big-tel:hover {
+      color: var(--c-light);
+    }
+    @media (max-width: 760px) {
+      body.page-contact .horaires-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body class="page-contact">
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand" aria-label="Thomas Plombier 24h sur 24, accueil">
+      <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="15" fill="#2A4035"/>
+        <path d="M22 14a9 9 0 0 1 9 9v3h6v-3a3 3 0 0 1 6 0v3h2a3 3 0 0 1 3 3v5a3 3 0 0 1-3 3h-2v9a9 9 0 0 1-18 0V35h-2a4 4 0 0 1-4-4v-2a4 4 0 0 1 4-4h2v-2a3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 1 1-6 0 9 9 0 0 1 9-9z" fill="#C2683F"/>
+        <circle cx="32" cy="44" r="3" fill="#F5EEE3"/>
+      </svg>
+      <span><strong>Thomas Plombier</strong><small>24h/24 &middot; 7j/7</small></span>
+    </a>
+
+    <nav class="primary-nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="nos-services.html">Services</a></li>
+        <li><a href="depannage-urgence.html">Urgence 24/7</a></li>
+        <li><a href="debouchage-canalisation.html">Débouchage</a></li>
+        <li><a href="recherche-fuite.html">Recherche de fuite</a></li>
+        <li><a href="wc-sanitaires.html">WC &amp; sanitaires</a></li>
+        <li><a href="tarifs.html">Tarifs</a></li>
+        <li><a href="zones-intervention.html">Zones</a></li>
+        <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <a href="tel:0100000000" class="btn btn-call">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span class="label">01 00 00 00 00</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Ouvrir le menu">
+        <span aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobile-nav" aria-label="Menu mobile">
+  <ul>
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="nos-services.html">Services</a></li>
+    <li><a href="depannage-urgence.html">Urgence 24/7</a></li>
+    <li><a href="debouchage-canalisation.html">Débouchage</a></li>
+    <li><a href="recherche-fuite.html">Recherche de fuite</a></li>
+    <li><a href="wc-sanitaires.html">WC &amp; sanitaires</a></li>
+    <li><a href="tarifs.html">Tarifs</a></li>
+    <li><a href="zones-intervention.html">Zones</a></li>
+    <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+  </ul>
+  <a href="tel:0100000000" class="btn btn-primary btn-block btn-lg">Appeler le 01 00 00 00 00</a>
+</div>
+
+<main>
+
+  <!-- HERO PAGE INTERNE -->
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Fil d'Ariane">
+        <ol>
+          <li><a href="index.html">Accueil</a></li>
+          <li aria-current="page">Contact</li>
+        </ol>
+      </nav>
+      <h1>Nous <span class="underline-hand">contacter</span></h1>
+      <p>Disponibles 24h/24 et 7j/7 à Paris 13e et en Île-de-France. Un artisan à l'écoute, prêt à intervenir dans l'heure.</p>
+    </div>
+  </section>
+
+  <!-- SECTION PRINCIPALE : URGENCE + FORMULAIRE + INFOS -->
+  <section class="section" data-sign>
+    <div class="container">
+      <div class="contact-split">
+
+        <!-- Colonne gauche : infos + urgence -->
+        <div class="stack reveal-left">
+
+          <!-- Bloc urgence -->
+          <div class="urgence-block">
+            <h3>Urgence plomberie ?</h3>
+            <p>Un plombier répond immédiatement, jour et nuit.</p>
+            <a href="tel:0100000000" class="big-tel">01 00 00 00 00</a>
+            <a href="tel:0100000000" class="btn btn-call btn-lg btn-block">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span class="label">Appeler maintenant</span>
+            </a>
+          </div>
+
+          <!-- Infos de contact -->
+          <ul class="info-list reveal" style="margin-top: var(--sp-5);">
+            <li>
+              <span class="ico">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" width="22" height="22"><path d="M12 21s-7-4.35-7-10a7 7 0 0 1 14 0c0 5.65-7 10-7 10z"/><circle cx="12" cy="11" r="2.5"/></svg>
+              </span>
+              <div>
+                <h4>Adresse</h4>
+                <p>2 rue du Chevaleret<br>75013 Paris</p>
+              </div>
+            </li>
+            <li>
+              <span class="ico">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" width="22" height="22"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </span>
+              <div>
+                <h4>Téléphone</h4>
+                <p><a href="tel:0100000000">01 00 00 00 00</a></p>
+              </div>
+            </li>
+            <li>
+              <span class="ico">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" width="22" height="22"><path d="M4 4h16v16H4z"/><path d="m4 6 8 6 8-6"/></svg>
+              </span>
+              <div>
+                <h4>E-mail</h4>
+                <p><a href="mailto:[EMAIL]">[EMAIL]</a></p>
+              </div>
+            </li>
+            <li>
+              <span class="ico">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" width="22" height="22"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              </span>
+              <div>
+                <h4>Disponibilité</h4>
+                <p>Ouvert 24h/24, 7j/7</p>
+              </div>
+            </li>
+          </ul>
+
+          <!-- Carte localisation placeholder -->
+          <div class="map-placeholder reveal reveal-delay-1" aria-label="Carte de localisation">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" width="40" height="40" style="margin-bottom:0.75rem;opacity:0.4"><path d="M12 21s-7-4.35-7-10a7 7 0 0 1 14 0c0 5.65-7 10-7 10z"/><circle cx="12" cy="11" r="2.5"/></svg>
+            <p>2 rue du Chevaleret, 75013 Paris</p>
+            <small>Paris 13e &middot; Île-de-France</small>
+          </div>
+        </div>
+
+        <!-- Colonne droite : formulaire -->
+        <div class="reveal-right">
+          <div class="section-head" style="margin-bottom: var(--sp-5);">
+            <span class="eyebrow">Demande de devis</span>
+            <h2>Envoyez-nous <span class="underline-hand">un message</span></h2>
+            <p>Décrivez votre situation et nous vous rappelons dans les plus brefs délais. Pour une urgence, appelez directement le <a href="tel:0100000000" class="text-primary"><strong>01 00 00 00 00</strong></a>.</p>
+          </div>
+
+          <form class="form-card" action="#" method="post" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="prenom">Prénom <span class="req">*</span></label>
+                <input type="text" id="prenom" name="prenom" autocomplete="given-name" required placeholder="Votre prénom">
+              </div>
+              <div class="field">
+                <label for="nom">Nom <span class="req">*</span></label>
+                <input type="text" id="nom" name="nom" autocomplete="family-name" required placeholder="Votre nom">
+              </div>
+            </div>
+
+            <div class="form-grid">
+              <div class="field">
+                <label for="tel">Téléphone <span class="req">*</span></label>
+                <input type="tel" id="tel" name="tel" autocomplete="tel" required placeholder="06 00 00 00 00">
+              </div>
+              <div class="field">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" autocomplete="email" placeholder="vous@exemple.fr">
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="adresse">Adresse d'intervention <span class="req">*</span></label>
+              <input type="text" id="adresse" name="adresse" autocomplete="street-address" required placeholder="Rue, code postal, ville">
+            </div>
+
+            <div class="field">
+              <label for="type">Type d'intervention <span class="req">*</span></label>
+              <select id="type" name="type" required>
+                <option value="" disabled selected>Choisissez un service…</option>
+                <option value="urgence">Dépannage d'urgence</option>
+                <option value="debouchage">Débouchage / curage</option>
+                <option value="fuite">Recherche de fuite</option>
+                <option value="wc">WC / sanitaires</option>
+                <option value="assainissement">Assainissement / hydrocurage</option>
+                <option value="autre">Autre</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="message">Description du problème <span class="req">*</span></label>
+              <textarea id="message" name="message" rows="5" required placeholder="Décrivez votre problème : localisation, symptômes observés, urgence…"></textarea>
+            </div>
+
+            <p class="form-note">Champs marqués <span class="req">*</span> obligatoires. Vos données sont utilisées uniquement pour répondre à votre demande, conformément au RGPD. Pas de transmission à des tiers.</p>
+
+            <button type="submit" class="btn btn-primary btn-lg btn-block">Envoyer ma demande</button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- HORAIRES -->
+  <section class="section section--cream section--tight" data-sign>
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Disponibilité</span>
+        <h2>Nos <span class="underline-hand">horaires</span></h2>
+        <p class="measure mx-auto">Thomas Plombier 24h/24h intervient à toute heure, même les nuits, week-ends et jours fériés. <strong>Aucun supplément caché</strong> pour les interventions hors heures ouvrées.</p>
+      </div>
+
+      <div class="horaires-grid reveal reveal-delay-1">
+        <div class="horaire-item">
+          <span class="jour">Lundi</span>
+          <span class="heure">24h/24</span>
+        </div>
+        <div class="horaire-item">
+          <span class="jour">Mardi</span>
+          <span class="heure">24h/24</span>
+        </div>
+        <div class="horaire-item">
+          <span class="jour">Mercredi</span>
+          <span class="heure">24h/24</span>
+        </div>
+        <div class="horaire-item">
+          <span class="jour">Jeudi</span>
+          <span class="heure">24h/24</span>
+        </div>
+        <div class="horaire-item">
+          <span class="jour">Vendredi</span>
+          <span class="heure">24h/24</span>
+        </div>
+        <div class="horaire-item">
+          <span class="jour">Samedi</span>
+          <span class="heure">24h/24</span>
+        </div>
+        <div class="horaire-item">
+          <span class="jour">Dimanche</span>
+          <span class="heure">24h/24</span>
+        </div>
+        <div class="horaire-item">
+          <span class="jour">Jours fériés</span>
+          <span class="heure">24h/24</span>
+        </div>
+      </div>
+
+      <div class="center reveal reveal-delay-2" style="margin-top: var(--sp-5);">
+        <a href="tel:0100000000" class="btn btn-primary btn-lg">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" width="18" height="18"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Appeler le 01 00 00 00 00
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PHOTO + RÉASSURANCE -->
+  <section class="section" data-sign>
+    <div class="container">
+      <div class="media-split reveal-left">
+        <div class="reveal-left">
+          <div class="img-frame img-frame--wide">
+            <img src="assets/images/intervention.jpg" alt="Plombier Thomas Plombier en intervention à Paris 13e, réparation de canalisation">
+            <div class="img-badge img-badge--br">
+              <div class="num">24/7</div>
+              <div class="lbl">Disponible</div>
+            </div>
+          </div>
+        </div>
+        <div class="stack reveal-right">
+          <div class="section-head">
+            <span class="eyebrow">Notre engagement</span>
+            <h2>Un artisan <span class="underline-hand">humain</span> et disponible</h2>
+            <p>Chez Thomas Plombier, vous parlez toujours à une personne réelle — pas à un standard téléphonique automatisé. Nous préférons la relation directe et la transparence sur les prix avant chaque intervention.</p>
+          </div>
+          <ul class="tick-list">
+            <li>Réponse téléphonique immédiate, 24h/24</li>
+            <li>Devis clair et sans surprise avant intervention</li>
+            <li>Artisan qualifié dépêché dans l'heure en urgence</li>
+            <li>Tarifs identiques nuit, week-end et jours fériés</li>
+            <li>Zone d'intervention : Paris 13e et Île-de-France</li>
+            <li>Facturation détaillée remise sur place</li>
+          </ul>
+          <div class="chip-row">
+            <span class="chip">Débouchage</span>
+            <span class="chip">Hydrocurage</span>
+            <span class="chip">Recherche de fuite</span>
+            <span class="chip">Urgence 24/7</span>
+            <span class="chip">WC &amp; sanitaires</span>
+          </div>
+          <div class="hero__cta">
+            <a href="tel:0100000000" class="btn btn-primary btn-lg">Appeler maintenant</a>
+            <a href="nos-services.html" class="btn btn-ghost btn-lg">Voir nos services</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ CONTACT -->
+  <section class="section section--dark bg-grain" data-sign>
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Questions fréquentes</span>
+        <h2>Avant de <span class="underline-hand">nous appeler</span></h2>
+        <p class="measure mx-auto">Retrouvez les réponses aux questions les plus courantes sur nos délais d'intervention, nos tarifs et nos zones.</p>
+      </div>
+
+      <div class="faq measure mx-auto reveal reveal-delay-1">
+
+        <details open>
+          <summary>Dans quel délai intervenez-vous en urgence ? <span class="chev" aria-hidden="true"></span></summary>
+          <div class="faq-body">
+            <p>Pour les urgences (fuite active, canalisation bouchée débordante, WC hors service), nous visons une intervention dans l'heure suivant votre appel sur Paris 13e et les arrondissements voisins. En Île-de-France, le délai peut varier entre 1h et 2h30 selon la localisation. Appelez-nous au <a href="tel:0100000000"><strong>01 00 00 00 00</strong></a> pour une estimation précise.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Le devis est-il gratuit ? <span class="chev" aria-hidden="true"></span></summary>
+          <div class="faq-body">
+            <p>Oui. Le devis téléphonique est systématiquement gratuit. Sur place, avant toute intervention, notre artisan évalue la situation et vous remet un devis écrit clair. Vous êtes libre de l'accepter ou non — aucun frais de déplacement n'est facturé si vous refusez le devis sur place en urgence signalée.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Intervenez-vous en dehors de Paris 13e ? <span class="chev" aria-hidden="true"></span></summary>
+          <div class="faq-body">
+            <p>Oui, nous intervenons dans tout Paris et en Île-de-France (92, 93, 94, 77, 78, 91, 95). Consultez notre <a href="zones-intervention.html">page des zones d'intervention</a> pour vérifier votre commune. Pour les zones les plus éloignées, nous vous conseillons d'appeler au préalable pour confirmer la disponibilité d'un artisan proche.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Quels modes de paiement acceptez-vous ? <span class="chev" aria-hidden="true"></span></summary>
+          <div class="faq-body">
+            <p>Nous acceptons le règlement par carte bancaire (sur place via terminal mobile), virement bancaire et chèque. Le paiement s'effectue à la fin de l'intervention, après remise de la facture détaillée. Pour toute question sur la facturation, consultez notre <a href="tarifs.html">page tarifs</a>.</p>
+          </div>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES EN LIEN (MAILLAGE INTERNE) -->
+  <section class="section section--primary-soft" data-sign>
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Nos interventions</span>
+        <h2>Tous nos <span class="underline-hand">services</span></h2>
+        <p class="measure mx-auto">Quel que soit votre problème de plomberie, nous avons la solution adaptée. Découvrez l'ensemble de nos prestations.</p>
+      </div>
+
+      <div class="grid grid-3 reveal reveal-delay-1">
+
+        <div class="card service-card" data-tilt>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" width="28" height="28"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          </div>
+          <h3>Urgence 24h/24</h3>
+          <p>Fuite, dégât des eaux, canalisation bouchée : un artisan dans l'heure, nuit, week-end et jours fériés compris.</p>
+          <a href="depannage-urgence.html" class="card-link">Dépannage urgence &rarr;</a>
+        </div>
+
+        <div class="card service-card" data-tilt>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" width="28" height="28"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2z"/><path d="M12 8v4l3 3"/></svg>
+          </div>
+          <h3>Débouchage &amp; curage</h3>
+          <p>Débouchage manuel, furet électrique ou hydrocurage haute pression pour tous types de canalisations bouchées.</p>
+          <a href="debouchage-canalisation.html" class="card-link">Débouchage canalisation &rarr;</a>
+        </div>
+
+        <div class="card service-card" data-tilt>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" width="28" height="28"><path d="M12 2a5 5 0 0 0-5 5c0 5 5 13 5 13s5-8 5-13a5 5 0 0 0-5-5z"/><circle cx="12" cy="7" r="1.5"/></svg>
+          </div>
+          <h3>Recherche de fuite</h3>
+          <p>Détection non destructive par thermographie ou corrélation acoustique pour localiser toute fuite cachée.</p>
+          <a href="recherche-fuite.html" class="card-link">Recherche de fuite &rarr;</a>
+        </div>
+
+        <div class="card service-card reveal-delay-2" data-tilt>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" width="28" height="28"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M8 6V4M16 6V4"/></svg>
+          </div>
+          <h3>WC &amp; sanitaires</h3>
+          <p>Remplacement de robinetterie, réparation WC, pose de mitigeur, silicone et joints : travaux de sanitaires toutes marques.</p>
+          <a href="wc-sanitaires.html" class="card-link">WC &amp; sanitaires &rarr;</a>
+        </div>
+
+        <div class="card service-card reveal-delay-3" data-tilt>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" width="28" height="28"><path d="M4 4h16M4 9h16M4 14h10M4 19h6"/></svg>
+          </div>
+          <h3>Nos tarifs</h3>
+          <p>Grille tarifaire transparente, devis gratuit avant intervention. Pas de mauvaise surprise sur la facture finale.</p>
+          <a href="tarifs.html" class="card-link">Consulter les tarifs &rarr;</a>
+        </div>
+
+        <div class="card service-card reveal-delay-4" data-tilt>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" width="28" height="28"><path d="M12 21s-7-4.35-7-10a7 7 0 0 1 14 0c0 5.65-7 10-7 10z"/><circle cx="12" cy="11" r="2.5"/></svg>
+          </div>
+          <h3>Zones d'intervention</h3>
+          <p>Paris 13e en priorité, puis tout Paris et l'ensemble de l'Île-de-France. Vérifiez si votre commune est couverte.</p>
+          <a href="zones-intervention.html" class="card-link">Voir les zones &rarr;</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- BANDE CTA FINALE -->
+  <div class="cta-band reveal-zoom">
+    <div class="container">
+      <h2>Besoin d'un plombier <span class="underline-hand">maintenant</span> ?</h2>
+      <p>Ne restez pas avec une fuite ou une canalisation bouchée. Nous intervenons dans l'heure à Paris 13e et en Île-de-France.</p>
+      <div class="hero__cta">
+        <a href="tel:0100000000" class="btn btn-primary btn-lg">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          01 00 00 00 00
+        </a>
+        <a href="#formulaire" class="btn btn-ghost btn-lg">Envoyer un message</a>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a href="index.html" class="brand" aria-label="Thomas Plombier 24h sur 24, accueil">
+          <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true">
+            <rect width="64" height="64" rx="15" fill="#C2683F"/>
+            <path d="M22 14a9 9 0 0 1 9 9v3h6v-3a3 3 0 0 1 6 0v3h2a3 3 0 0 1 3 3v5a3 3 0 0 1-3 3h-2v9a9 9 0 0 1-18 0V35h-2a4 4 0 0 1-4-4v-2a4 4 0 0 1 4-4h2v-2a3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 1 1-6 0 9 9 0 0 1 9-9z" fill="#2A4035"/>
+            <circle cx="32" cy="44" r="3" fill="#F5EEE3"/>
+          </svg>
+          <span><strong>Thomas Plombier</strong><small>24h/24 &middot; 7j/7</small></span>
+        </a>
+        <p>Votre plombier de confiance à Paris 13e et en Île-de-France. Débouchage, recherche de fuite, dépannage d'urgence et sanitaires, jour et nuit.</p>
+        <a href="tel:0100000000" class="footer-call">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="width:22px;height:22px"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          01 00 00 00 00
+        </a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="nos-services.html">Services</a></li>
+          <li><a href="depannage-urgence.html">Urgence 24/7</a></li>
+          <li><a href="debouchage-canalisation.html">Débouchage</a></li>
+          <li><a href="recherche-fuite.html">Recherche de fuite</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>En savoir plus</h4>
+        <ul>
+          <li><a href="wc-sanitaires.html">WC &amp; sanitaires</a></li>
+          <li><a href="tarifs.html">Tarifs</a></li>
+          <li><a href="zones-intervention.html">Zones d'intervention</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Coordonnées</h4>
+        <ul class="footer-contact">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-4.35-7-10a7 7 0 0 1 14 0c0 5.65-7 10-7 10z"/><circle cx="12" cy="11" r="2.5"/></svg> 2 rue du Chevaleret, 75013 Paris</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <a href="tel:0100000000">01 00 00 00 00</a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="m4 6 8 6 8-6"/></svg> <a href="mailto:[EMAIL]">[EMAIL]</a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Ouvert 24h/24, 7j/7</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; <span data-year>2026</span> Thomas Plombier 24h/24h &middot; SIRET 106 494 032 &middot; Responsable de publication&nbsp;: Meryvonne Seguin</p>
+      <div class="footer-legal-links">
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="zones-intervention.html">Zones d'intervention</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </div>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Plumber",
+    "name": "Thomas Plombier 24h/24h",
+    "image": "https://[DOMAINE]/assets/images/hero.jpg",
+    "url": "https://[DOMAINE]/",
+    "telephone": "+33100000000",
+    "priceRange": "€€",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2 rue du Chevaleret",
+      "addressLocality": "Paris",
+      "postalCode": "75013",
+      "addressCountry": "FR"
+    },
+    "areaServed": ["Paris 13e", "Paris", "Île-de-France"],
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "00:00",
+      "closes": "23:59"
+    },
+    "identifier": "106 494 032"
+  }
+  </script>
+</footer>
+
+<!-- BARRE STICKY MOBILE -->
+<div class="sticky-call">
+  <a href="tel:0100000000" class="btn btn-primary">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" width="18" height="18"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    Appeler
+  </a>
+  <a href="contact.html" class="btn btn-ghost">Devis</a>
+</div>
+
+</body>
+</html>
